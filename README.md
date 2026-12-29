@@ -9,6 +9,7 @@
 [![Rust](https://img.shields.io/badge/Built%20with-Rust-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-0078D6?logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9N4W7JZMKF1L)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20MicoSIM5186-107C10?logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9N4W7JZMKF1L)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Educational](https://img.shields.io/badge/Use-Educational%20%26%20Lab%20Practice-2ea44f)](#for-students-fork--add-your-own-lab-experiment)
 
 </div>
@@ -131,6 +132,15 @@ Requires the **Windows 10/11 SDK** (`makeappx.exe`, `makepri.exe`, `signtool.exe
 This outputs:
 - `dist\MicoSIM5186_1.0.0.0_x64_Store.msix` — clean unsigned package for Microsoft Partner Center
 - `dist\MicoSIM5186_1.0.0.0_x64_Sideload.msix` + `dist\MicoSIM5186_TestCert.cer` — self-signed local installer for Windows 10/11
+
+---
+
+## Community & License
+
+- **License**: Released under the [MIT License](LICENSE).
+- **Contributing**: Read [CONTRIBUTING.md](CONTRIBUTING.md) for branch conventions, testing, and PR guidelines.
+- **Code of Conduct**: Please follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+- **Security**: See [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
 
 ---
 
