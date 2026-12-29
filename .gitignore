@@ -1,0 +1,20 @@
+# Build & distribution outputs
+/target/
+/dist/
+*.exe
+*.msix
+*.msixbundle
+*.cer
+*.pfx
+
+# MSIX staging & generated PRI intermediates
+packaging/msix/staging/
+packaging/msix/priconfig.xml
+packaging/msix/Assets/resources*.pri
+
+# Rust / Editor / OS artifacts
+**/*.rs.bk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
